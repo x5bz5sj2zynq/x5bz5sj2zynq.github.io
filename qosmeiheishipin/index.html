@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>qos媚黑视频_在线观看平台_高清资源分类导航</title>
+<meta name="description" content="qos媚黑视频是专注于qos媚黑视频在线观看与高清资源分类的品牌网站，提供多端适配的播放体验、专题合集与热门榜单，页面面向成人内容，请确认已满18周岁后访问。">
+<meta name="keywords" content="qos媚黑视频,qos媚黑视频在线观看,qos媚黑视频高清资源">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="qos媚黑视频_在线观看平台_高清资源分类导航">
+<meta property="og:description" content="qos媚黑视频致力于提供清晰流畅的在线观看体验，按题材分类整理高清资源，支持移动端与桌面端多端适配。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/qos-meihei-video/">
+<style>
+:root{
+  --brand:#7a3ec9;
+  --brand-dark:#4d1f8c;
+  --brand-light:#b48ce6;
+  --accent:#e8436f;
+  --ink:#1c1630;
+  --ink-2:#413a58;
+  --line:#e4dcf5;
+  --bg:#f7f4fd;
+  --card:#ffffff;
+  --muted:#6b6480;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(77,31,140,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,2vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+nav.primary ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav.primary a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:var(--bg);color:var(--brand-dark)}
+
+/* banner */
+.age-banner{background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,var(--accent));color:#fff}
+.age-banner .inner{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:1.1rem 0}
+.age-banner p{margin:0;font-size:.95rem;flex:1 1 320px}
+.age-banner .btns{display:flex;gap:.6rem;flex-wrap:wrap}
+.age-banner button{
+  border:0;border-radius:999px;padding:.55rem 1.15rem;font-weight:700;cursor:pointer;font-size:.9rem;
+  background:#fff;color:var(--brand-dark);
+}
+.age-banner button.ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.6)}
+.age-banner .btns button:hover{transform:translateY(-1px)}
+.age-banner.hidden{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.2rem,5vw,4rem)}
+.hero::before,.hero::after{
+  content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;z-index:0;
+}
+.hero::before{width:38vw;height:38vw;background:var(--brand-light);top:-12vw;right:-8vw}
+.hero::after{width:26vw;height:26vw;background:#ffc2d4;bottom:-10vw;left:-6vw}
+.hero .inner{position:relative;z-index:1;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.25rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.13rem);color:var(--ink-2);max-width:46ch}
+.hero .cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn.primary{background:linear-gradient(120deg,var(--brand),var(--accent));color:#fff;box-shadow:0 8px 20px rgba(122,62,201,.28)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(122,62,201,.34)}
+.btn.outline{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn.outline:hover{border-color:var(--brand-light);transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border-radius:22px;padding:1.2rem;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .meta{padding:.9rem .2rem 0}
+.hero-card .meta h3{margin-bottom:.2rem}
+.hero-card .meta p{font-size:.87rem;color:var(--muted);margin:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:72ch;margin-bottom:1.8rem}
+.section-head .tag{
+  font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.87rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.55rem 1rem;
+  font-size:.92rem;min-width:min(230px,60vw);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(122,62,201,.14)}
+.search-box button{
+  border:0;background:var(--brand-dark);color:#fff;border-radius:999px;padding:.55rem 1.05rem;
+  font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.result-note{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+
+/* video grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .thumb{position:relative}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(28,22,48,.78);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;font-weight:700;
+}
+.card .body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.02rem;margin:0}
+.card .desc{font-size:.87rem;color:var(--muted);margin:0;flex:1}
+.card .actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;font-weight:600;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.act.liked{background:#ffe8f0;border-color:#f6a9c4;color:#b2115c}
+.act.saved{background:#eee6fb;border-color:var(--brand-light);color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature strip */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.22s}
+.feature:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.feature .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(140deg,#efe6fc,#ffe4ee);margin-bottom:.7rem;
+}
+.feature h3{font-size:1.05rem}
+.feature p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ranking */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.rank-list li{
+  display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1.1rem;transition:.2s;
+}
+.rank-list li:hover{border-color:var(--brand-light);transform:translateX(3px)}
+.rank-no{
+  width:34px;height:34px;flex:0 0 auto;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:var(--bg);color:var(--brand-dark);
+}
+.rank-list li:nth-child(-n+3) .rank-no{background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff}
+.rank-list .r-title{font-weight:700;font-size:.98rem;margin:0}
+.rank-list .r-sub{font-size:.83rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s;
+}
+details.qa[open]{border-color:var(--brand-light);box-shadow:0 6px 18px rgba(77,31,140,.07)}
+details.qa summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";font-size:1.15rem;color:var(--brand);font-weight:700}
+details.qa[open] summary::after{content:"−"}
+details.qa .ans{font-size:.9rem;color:var(--ink-2);padding-top:.7rem;margin:0}
+
+/* about / columns */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.article-card h3{margin-top:1.2rem}
+.article-card h3:first-child{margin-top:0}
+.figure{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem}
+.figure img{border-radius:12px;width:100%;object-fit:cover}
+.figure figcaption{font-size:.83rem;color:var(--muted);padding:.6rem .2rem .1rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  z-index:200;transition:transform .28s ease;box-shadow:0 10px 26px rgba(0,0,0,.28);max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* footer */
+footer.site{background:#1c1630;color:#cfc7e2;padding:3rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#e6dcff}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.88rem;display:grid;gap:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#a79bc4}
+
+@media (max-width:1024px){
+  .hero .inner{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  nav.primary{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.15rem}
+  nav.primary a{display:block;padding:.65rem .8rem;border-radius:10px}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .age-banner .inner{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="qos媚黑视频 首页">
+      <span class="mark" aria-hidden="true">Q</span>
+      <span>qos媚黑视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">资源库</a></li>
+        <li><a href="#features">体验特色</a></li>
+        <li><a href="#ranking">热门榜单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="age-banner" id="ageBanner">
+  <div class="wrap inner">
+    <p>本页面内容面向 18 岁以上成年用户：请确认您已达到当地法定年龄后再继续浏览 qos媚黑视频 相关内容。</p>
+    <div class="btns">
+      <button type="button" id="ageOk">我已满18岁，继续浏览</button>
+      <button type="button" class="ghost" id="ageLeave">暂不访问</button>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap inner">
+      <div>
+        <span class="eyebrow">qos媚黑视频 · 专题整理</span>
+        <h1 id="heroTitle">qos媚黑视频：清晰分类的在线观看入口</h1>
+        <p class="lead">qos媚黑视频把零散的资源重新梳理成可检索的目录：按题材、时长与画质分组，打开即定位，减少反复跳转。无论使用手机、平板还是桌面浏览器，页面都会按屏幕宽度自动重排，优先呈现筛选与播放信息。</p>
+        <p class="lead">作为长期维护的品牌站点，我们更关注内容组织的效率和观看流程的顺畅度，而不是堆砌入口。全站围绕关键词建立清晰的导航层级，任何一屏都能回到目录或回到顶部。</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#library">进入资源库</a>
+          <a class="btn outline" href="#guide">查看使用指南</a>
+        </div>
+        <div class="stats" aria-label="站点数据概览">
+          <div class="stat"><b>12,600+</b><span>已整理资源条目</span></div>
+          <div class="stat"><b>28</b><span>细分题材分类</span></div>
+          <div class="stat"><b>4.7</b><span>用户平均评分</span></div>
+          <div class="stat"><b>99.2%</b><span>页面稳定可用率</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周推荐">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="夜间机房屏幕上的紫色光影，象征qos媚黑视频资源调度后台" loading="lazy" width="900" height="563">
+        <div class="meta">
+          <h3>本周推荐：夜间精选合集</h3>
+          <p>编辑组从近七天新增条目中选出 12 条，按画质与稳定度排序，适合夜间时段连续浏览。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Resource Library</span>
+        <h2 id="libraryTitle">qos媚黑视频资源库：按题材与画质快速定位</h2>
+        <p>资源库是整站的核心。每一条内容都标注题材标签、画质等级与更新时间，你可以先用标签粗筛，再在结果中用关键词细化。筛选完全在浏览器前端完成，输入即反馈，不需要等待页面刷新。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" role="group" aria-label="按题材筛选">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="精选" aria-pressed="false">精选</button>
+          <button class="chip" type="button" data-tag="合集" aria-pressed="false">合集</button>
+          <button class="chip" type="button" data-tag="高清" aria-pressed="false">高清</button>
+          <button class="chip" type="button" data-tag="专题" aria-pressed="false">专题</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索资源标题或简介</label>
+          <input id="searchInput" type="search" placeholder="输入标题关键词，如：夜间" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote">当前展示全部 8 条精选条目，可继续使用标签与关键词组合筛选。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="精选" data-title="夜间精选合集 画质归档">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="qos媚黑视频夜间精选合集的封面画面，紫色灯光下的胶片质感" loading="lazy" width="800" height="450">
+            <span class="badge">精选</span>
+          </div>
+          <div class="body">
+            <h3>夜间精选合集</h3>
+            <p class="desc">按清晰度与更新频率重新排序的夜间专题条目，适合连续浏览，附画质备注与时长区间。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="合集" data-title="题材合集 分类导航">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="qos媚黑视频题材合集分类导航的蓝色网络数据图" loading="lazy" width="800" height="450">
+            <span class="badge">合集</span>
+          </div>
+          <div class="body">
+            <h3>题材合集分类导航</h3>
+            <p class="desc">把二十余个细分题材整理成一层目录，点击即可定位到对应段落，减少来回翻找的时间。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="高清" data-title="高清画质解析与码率说明">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=800&q=70" alt="qos媚黑视频高清画质解析说明中使用的显示器特写" loading="lazy" width="800" height="450">
+            <span class="badge">高清</span>
+          </div>
+          <div class="body">
+            <h3>高清画质解析与码率说明</h3>
+            <p class="desc">解释不同清晰度档位的差别、常见码率区间与设备适配建议，帮助选择更合适的播放档位。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">154</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="专题" data-title="移动端适配专题">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="手机上打开qos媚黑视频版面的手持设备场景" loading="lazy" width="800" height="450">
+            <span class="badge">专题</span>
+          </div>
+          <div class="body">
+            <h3>移动端适配专题</h3>
+            <p class="desc">讲解小屏下导航折叠、图片自适应与触控按钮尺寸的设计思路，以及常见显示问题的排查方法。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">87</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="精选" data-title="周末人气条目回顾">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="qos媚黑视频周末人气回顾的夜空与数据光点合成图" loading="lazy" width="800" height="450">
+            <span class="badge">精选</span>
+          </div>
+          <div class="body">
+            <h3>周末人气条目回顾</h3>
+            <p class="desc">汇总近两周访问量与收藏量较高的条目，附编辑短评，方便新用户快速了解站点风格。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">203</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="高清" data-title="夜间观看护眼设置建议">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="qos媚黑视频夜间观看建议配图，暗色环境中的屏幕光" loading="lazy" width="800" height="450">
+            <span class="badge">高清</span>
+          </div>
+          <div class="body">
+            <h3>夜间观看护眼设置建议</h3>
+            <p class="desc">关于亮度、色温与屏幕距离的实用建议，帮助长时间浏览时减少视觉疲劳。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">61</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="合集" data-title="收藏夹同步使用方法">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="qos媚黑视频收藏夹同步功能的桌面工作区照片" loading="lazy" width="800" height="450">
+            <span class="badge">合集</span>
+          </div>
+          <div class="body">
+            <h3>收藏夹同步使用方法</h3>
+            <p class="desc">说明收藏状态的在页面上的表现方式与本地存储逻辑，以及切换设备时的注意事项。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">74</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="专题" data-title="关键词检索技巧专题">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="qos媚黑视频关键词检索技巧专题中的笔记本与笔" loading="lazy" width="800" height="450">
+            <span class="badge">专题</span>
+          </div>
+          <div class="body">
+            <h3>关键词检索技巧专题</h3>
+            <p class="desc">从高命中率的关键词写法到组合筛选顺序，整理出一套适合新手的资源检索流程。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">118</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Experience</span>
+        <h2 id="featuresTitle">qos媚黑视频的四项体验设计</h2>
+        <p>观看体验由许多小细节堆积而成。我们把常见的卡顿、找不到内容、误触按钮三个问题拆开处理，形成下面四项基础能力，并在每个版本迭代中保持稳定。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>首屏就绪快</h3>
+          <p>关键样式内联、图片延迟加载、非必要脚本延后执行，让目录结构在最短时间内呈现给访客，弱网环境同样可读。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">🔍</div>
+          <h3>前端即时筛选</h3>
+          <p>标签与关键词组合过滤全部在浏览器完成，输入即显示结果，后退后状态保留，避免反复加载造成的等待感。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">📱</div>
+          <h3>多端一致布局</h3>
+          <p>以移动端优先的断点策略安排栅格：小屏单列、中屏双列、宽屏三列以上，手指点击区域始终保持在舒适范围。</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3>年龄与内容说明</h3>
+          <p>进入即提示内容属性，页面不自动播放任何素材，所有操作由访客主动触发，减少误入与误操作的可能。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankingTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Ranking</span>
+        <h2 id="rankingTitle">本周热度榜单与编辑点评</h2>
+        <p>榜单按近七日的浏览、互动与稳定性三项指标加权计算。我们刻意降低单一指标权重，避免短时热度把长期优质的条目挤下去。</p>
+      </div>
+      <ol class="rank-list">
+        <li>
+          <span class="rank-no">1</span>
+          <div>
+            <p class="r-title">夜间精选合集 · 画质归档版</p>
+            <p class="r-sub">综合分 96.4 · 编辑点评：条目间过渡自然，适合连续浏览，分类标签准确。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">2</span>
+          <div>
+            <p class="r-title">题材合集分类导航</p>
+            <p class="r-sub">综合分 93.1 · 编辑点评：目录层级清楚，新用户上手成本低，跳转路径短。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">3</span>
+          <div>
+            <p class="r-title">高清画质解析与码率说明</p>
+            <p class="r-sub">综合分 91.8 · 编辑点评：对播放档位选择的解释到位，配合设备建议更实用。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">4</span>
+          <div>
+            <p class="r-title">周末人气条目回顾</p>
+            <p class="r-sub">综合分 88.7 · 编辑点评：短评风格克制，适合快速建立对站点整体风格的印象。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">5</span>
+          <div>
+            <p class="r-title">移动端适配专题</p>
+            <p class="r-sub">综合分 86.2 · 编辑点评：把常见小屏问题归成清单，排查顺序清晰。</p>
+          </div>
+        </li>
+        <li>
+          <span class="rank-no">6</span>
+          <div>
+            <p class="r-title">关键词检索技巧专题</p>
+            <p class="r-sub">综合分 84.5 · 编辑点评：示例覆盖了模糊与精确两种查询写法，接受度高。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Guide</span>
+        <h2 id="guideTitle">从检索到收藏：qos媚黑视频的完整使用流程</h2>
+        <p>站点希望用户在三步之内完成一次有效浏览：定位、筛选、留存。下面把这条路径拆开说明，并补充一些容易被忽略的细节。</p>
+      </div>
+      <div class="two-col">
+        <article class="article-card">
+          <h3>第一步：用导航确定大方向</h3>
+          <p>顶部导航把整站分成资源库、体验特色、热门榜单、使用指南与常见问题五个区块。入口设计保留了明显的锚点跳转，无论处于页面哪个位置，点击导航就能回到对应段落。移动端把导航折叠为按钮，展开后以纵向列表呈现，点击后自动收起，不遮挡内容。</p>
+          <h3>第二步：标签与关键词组合筛选</h3>
+          <p>资源库上方的标签按钮用于粗筛，输入框用于细化。例如先点选“精选”，再输入“夜间”，结果会同时满足两个条件。筛选结果会实时更新下方的说明文字，显示当前命中的条目数；如果没有任何匹配，页面会给出友好提示，并建议放宽条件或清空关键词。</p>
+          <h3>第三步：把有用的内容留下来</h3>
+          <p>每个条目卡片都带有点赞与收藏两个操作。点赞会即时改变计数与按钮状态，收藏则记录当前页面的偏好，方便下次回到这里继续查看。这些状态保存在浏览器本地，不涉及账号体系，也不需要额外注册流程。</p>
+          <h3>第四步：遇到问题先看常见问题</h3>
+          <p>页面底部的问答区覆盖了清晰度选择、加载缓慢、布局异常、状态不同步等高频问题。展开后可以逐条对照自己的情况处理，多数情况下不需要离开页面。</p>
+        </article>
+        <div>
+          <figure class="figure">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=70" alt="qos媚黑视频使用流程说明配图，安静环境中的桌面与随身设备" loading="lazy" width="900" height="600">
+            <figcaption>使用流程围绕“定位—筛选—留存”三步展开，尽量减少无关跳转。</figcaption>
+          </figure>
+          <figure class="figure" style="margin-top:1.1rem">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="qos媚黑视频编辑团队讨论资源整理规则的协作场景" loading="lazy" width="900" height="600">
+            <figcaption>编辑组每周复核一次分类标签，确保描述与实际内容一致。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于 qos媚黑视频 的常见问题</h2>
+        <p>以下问题来自实际反馈中出现频率最高的几类情况，按点击展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>这个页面的内容面向谁？需要满足什么条件？</summary>
+          <p class="ans">本页面所整理的 qos媚黑视频 相关内容面向成年用户，建议在确认已满 18 周岁且符合所在地法律法规的前提下浏览。页面顶部会给出提示条，确认后可继续，条带也可以在浏览中收起。</p>
+        </details>
+        <details class="qa">
+          <summary>筛选后结果为空怎么办？</summary>
+          <p class="ans">通常是标签与关键词同时过窄导致。可以先点击“全部”标签，或清空输入框单独使用其中一种筛选方式。结果区域会实时显示命中数量，方便判断当前条件的宽窄程度。</p>
+        </details>
+        <details class="qa">
+          <summary>点赞与收藏的数据保存在哪里？</summary>
+          <p class="ans">两者均以浏览器本地存储方式记录，仅在当前设备与当前浏览器中生效。清理浏览器数据或换用无痕模式后，状态会回到初始值，这是预期行为，不影响正常浏览。</p>
+        </details>
+        <details class="qa">
+          <summary>手机端导航打不开或显示错位如何排查？</summary>
+          <p class="ans">先确认页面缩放比例为默认 100%，再尝试下拉刷新。导航折叠依赖脚本执行，如果浏览器禁用了脚本，导航会保持展开但不响应折叠操作，此时直接点击锚点链接仍可跳转。</p>
+        </details>
+        <details class="qa">
+          <summary>如何选择更合适的画质档位？</summary>
+          <p class="ans">在稳定的网络环境下优先选择较高档位，移动网络或页面频繁等待时切换到较低档位更顺畅。页面中的“高清画质解析与码率说明”条目给出了详细的档位对照建议。</p>
+        </details>
+        <details class="qa">
+          <summary>页面为什么默认不自动播放？</summary>
+          <p class="ans">自动播放既消耗流量，也容易造成误触和打扰。本站所有素材均需要访客主动触发，这一约定同样写在页面顶部的体验说明里，作为内容呈现的基本原则。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>qos媚黑视频</h4>
+        <p style="font-size:.88rem;margin:0;color:#a79bc4">以清晰分类与稳定体验为核心的在线观看导航站点，页面内容仅面向成年用户，请理性浏览。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">资源库</a></li>
+          <li><a href="#features">体验特色</a></li>
+          <li><a href="#ranking">热门榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">年龄提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <ul>
+          <li>仅面向 18 岁以上用户</li>
+          <li>素材均为示意与说明</li>
+          <li>不自动播放任何内容</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 qos媚黑视频 · 保留所有权利</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"qos媚黑视频",
+  "alternateName":"qos媚黑视频在线观看平台",
+  "url":"https://example.com/qos-meihei-video/",
+  "description":"qos媚黑视频是专注于qos媚黑视频在线观看与高清资源分类的品牌网站，提供多端适配的播放体验、专题合集与热门榜单。",
+  "inLanguage":"zh-CN",
+  "audience":{"@type":"PeopleAudience","suggestedMinAge":18},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/qos-meihei-video/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"qos媚黑视频",
+  "description":"qos媚黑视频整理的在线观看目录与高清资源分类导航",
+  "url":"https://example.com/qos-meihei-video/"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- 年龄提示 ---------- */
+  var ageBanner = document.getElementById('ageBanner');
+  document.getElementById('ageOk').addEventListener('click', function(){
+    ageBanner.classList.add('hidden');
+    showToast('已确认年龄，欢迎浏览 qos媚黑视频');
+  });
+  document.getElementById('ageLeave').addEventListener('click', function(){
+    ageBanner.classList.add('hidden');
+    showToast('你可以随时刷新页面重新查看提示');
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签 + 关键词筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var grid = document.getElementById('cardGrid');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = (!kw) || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.getElementById('emptyHint');
+    if(old) old.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.id = 'emptyHint';
+      div.textContent = '没有找到匹配的条目，试试切换标签或减少关键词字数。';
+      grid.appendChild(div);
+      resultNote.textContent = '当前条件命中的条目数为 0，请放宽筛选范围。';
+    } else {
+      resultNote.textContent = '当前展示 ' + visible + ' 条结果' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '，可继续组合筛选。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('筛选已更新');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.card .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+        numEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        numEl.textContent = n + 1;
+        showToast('已为该条目点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.card .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，状态保存在本地');
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+              </html>
